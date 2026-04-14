@@ -181,7 +181,9 @@ const nestedObject: { name: string; details: { age: number; city: string } } = {
     friends: [
         { name: "Eve", details: { age: 28, city: "Chicago" } },
         { name: "Frank", age: 32 },
-        { name: "Grace", details: { age: 30, city: "Miami" } }
+        { name: "Grace", details: { age: 30, city: "Miami" } },
+        { name: "Heidi", details: { age: 27, city: "Seattle" } }
+
     ]
 };
 console.log(nestedObject.friends[0].details.age);
